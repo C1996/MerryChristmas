@@ -586,10 +586,11 @@
     <script>
 
         const audioPlayer = document.getElementById('audioPlayer');
+        const musicBtn = document.getElementById('musicBtn');
         audioPlayer.loop = true
         audioPlayer.addEventListener('loadeddata', () => {
             audioPlayer.play().catch(error => {
-                document.addEventListener('click', () => {
+                musicBtn.addEventListener('click', () => {
                     audioPlayer.play();
                 });
             });
@@ -597,10 +598,10 @@
 
         // 礼物对应的祝福
         const giftMessages = [
-            "🐷 你打开了红色礼物！里面装满了健康与平安，祝你身体康健！",
-            "🐷 你打开了蓝色礼物！里面是智慧与知识，愿你来年事业有成！",
-            "🐰 你打开了绿色礼物！里面是希望与成长，愿你的每一天都充满活力！",
-            "🐰 你打开了金色礼物！里面是财富与幸运，愿财源滚滚，好运常伴！"
+            "🐷 你打开了红色礼物，里面装满了红色的猪头",
+            "🐷 你打开了蓝色礼物！里面装满了蓝色的猪头",
+            "🐰 你打开了绿色礼物！里面装满了绿色的猪头",
+            "🐰 你打开了金色礼物！里面装满了金色色的猪头"
         ];
 
         // 初始化函数
