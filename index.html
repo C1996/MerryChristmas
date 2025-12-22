@@ -69,7 +69,7 @@
 
         .header h1 {
             font-family: 'Mountains of Christmas', cursive;
-            font-size: 1.8rem;
+            font-size: 1.6rem;
             margin-bottom: 10px;
             color: #ffcc00;
             text-shadow: 0 0 10px currentColor;
@@ -591,11 +591,8 @@
     <script>
 
         const audioPlayer = document.getElementById('audioPlayer');
-        const musicBtn = document.getElementById('musicBtn');
         audioPlayer.loop = true
-        musicBtn.addEventListener('click', () => {
-            audioPlayer.play();
-        });
+
 
         // 礼物对应的祝福
         const giftMessages = [
@@ -681,7 +678,7 @@
                 createStarEffect(e.clientX, e.clientY);
 
                 // 30%的几率同时创建烟花
-                if (Math.random() < 0.3) {
+                if (Math.random() < 0.5) {
                     createFirework(e.clientX, e.clientY);
                 }
             });
@@ -745,7 +742,7 @@
 
             // 4. 更多雪花按钮
             document.getElementById('snowBtn').addEventListener('click', function () {
-                createSnowflakes(30);
+                createSnowflakes(50);
 
                 // 在按钮位置创建雪花效果
                 const rect = this.getBoundingClientRect();
@@ -780,6 +777,8 @@
                 const blessingDisplay = document.getElementById('blessingDisplay');
                 blessingDisplay.textContent = "🎵 圣诞铃声正在响起... 叮叮当，叮叮当，铃儿响叮当！";
                 blessingDisplay.style.backgroundColor = 'rgba(255, 204, 0, 0.2)';
+
+                audioPlayer.play();
 
                 // 创建音乐音符效果
                 for (let i = 0; i < 12; i++) {
