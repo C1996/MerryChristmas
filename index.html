@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
     <title>🐷🐰圣圣诞诞快快乐乐</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -580,7 +580,7 @@
     </div>
 
     <audio id="audioPlayer" controls>
-        <source src="./내겐 그대뿐이죠.mp3" type="audio/mpeg">
+        <source src="./Jingle Bells.mp3" type="audio/mpeg">
     </audio>
 
     <script>
@@ -588,12 +588,8 @@
         const audioPlayer = document.getElementById('audioPlayer');
         const musicBtn = document.getElementById('musicBtn');
         audioPlayer.loop = true
-        audioPlayer.addEventListener('loadeddata', () => {
-            audioPlayer.play().catch(error => {
-                musicBtn.addEventListener('click', () => {
-                    audioPlayer.play();
-                });
-            });
+        musicBtn.addEventListener('click', () => {
+            audioPlayer.play();
         });
 
         // 礼物对应的祝福
